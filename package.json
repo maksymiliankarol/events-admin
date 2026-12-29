@@ -1,0 +1,21 @@
+{
+  "name": "locale-admin",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "city-add": "node --env-file=.env.production src/index.ts city-add",
+    "city-add:dev": "node --env-file=.env src/index.ts city-add",
+    "city-delete": "node --env-file=.env.production src/index.ts city-delete",
+    "city-delete:dev": "node --env-file=.env src/index.ts city-delete",
+    "source-add": "node --env-file=.env.production src/index.ts source-add",
+    "source-add:dev": "node --env-file=.env src/index.ts source-add",
+    "source-delete": "node --env-file=.env.production src/index.ts source-delete",
+    "source-delete:dev": "node --env-file=.env src/index.ts source-delete",
+    "commands": "node src/index.ts",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  }
+}
