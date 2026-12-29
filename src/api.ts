@@ -10,12 +10,13 @@ const request = async (method: string, path: string, body?: unknown) => {
       'content-type': 'application/json',
     },
     body: JSON.stringify(body),
-    signal: AbortSignal.timeout(30_000),
+    signal: AbortSignal.timeout(120_000),
   })
 
   if (!res.ok) throw new Error(`${res.status}: ${await res.text()}`)
   return res.status === 204 ? null : res.json()
 }
 
-export const post = (path: string, body: unknown) => request('POST', path, body)
+export const get = (path: string) => request('GET', path)
+export const post = (path: string, body?: unknown) => request('POST', path, body)
 export const del = (path: string) => request('DELETE', path)

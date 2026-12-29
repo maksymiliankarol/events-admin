@@ -9,8 +9,12 @@
     "city-delete:dev": "node --env-file=.env src/index.ts city-delete",
     "source-add": "node --env-file=.env.production src/index.ts source-add",
     "source-add:dev": "node --env-file=.env src/index.ts source-add",
+    "source-list": "node --env-file=.env.production src/index.ts source-list",
+    "source-list:dev": "node --env-file=.env src/index.ts source-list",
     "source-delete": "node --env-file=.env.production src/index.ts source-delete",
     "source-delete:dev": "node --env-file=.env src/index.ts source-delete",
+    "events": "node --env-file=.env.production src/index.ts events",
+    "events:dev": "node --env-file=.env src/index.ts events",
     "commands": "node src/index.ts",
     "typecheck": "tsc"
   },

@@ -2,6 +2,8 @@ import { cityAdd } from './commands/city-add.ts'
 import { cityDelete } from './commands/city-delete.ts'
 import { sourceAdd } from './commands/source-add.ts'
 import { sourceDelete } from './commands/source-delete.ts'
+import { events } from './commands/events.ts'
+import { sourceList } from './commands/source-list.ts'
 
 const commands: Record<string, { usage: string; run: (args: string[]) => Promise<void> }> = {
   'city-add': {
@@ -16,9 +18,17 @@ const commands: Record<string, { usage: string; run: (args: string[]) => Promise
     usage: '--city <city-id> --name <name> --url <url>',
     run: sourceAdd,
   },
+  'source-list': {
+    usage: '<city-id>',
+    run: sourceList,
+  },
   'source-delete': {
     usage: '<source-id>',
     run: sourceDelete,
+  },
+  events: {
+    usage: '<city-id>',
+    run: events,
   },
 }
 

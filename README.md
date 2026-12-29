@@ -1,8 +1,8 @@
 # Metalogrom Locale Admin
 
-CLI for managing cities and their sources.
+CLI for managing cities, their sources and upcoming events.
 
-Requires Node 24+ and pnpm. Run `pnpm install`, then set `API_URL` and `ADMIN_KEY` in `.env.production` (prod) and `.env` (dev).
+Requires Node 24+ and pnpm. Run `pnpm install`, then set `API_URL`, `ADMIN_KEY` in `.env.production` (prod) and `.env` (dev).
 
 ```bash
 # List commands
@@ -13,13 +13,23 @@ pnpm city-add --name new-york --label "New York" --country US
 pnpm city-delete 1
 
 # Add and delete a source (--city is the city ID)
-pnpm source-add --city 1 --name "Example" --url https://example.com
+pnpm source-add --city 1 --name "Example" --url https://example.com/events
+
+# List a city's sources (by city ID)
+pnpm source-list 1
+
+# Delete city source (by source ID)
 pnpm source-delete 1
+
+# Collect events for the next 7 days (by city ID)
+pnpm events 1
 ```
+
+`events` reads the first page of each source and saves a numbered list to `output/city-<id>-<date>.md`.
 
 Deleting a city also deletes its sources.
 
-Commands run on prod. Add `:dev` (for example `pnpm city-add:dev`) to use your local `locale-api`.
+Commands run on prod. Add `:dev` (for example `pnpm events:dev 1`) to use your local `locale-api`.
 
 ## Development
 
