@@ -1,5 +1,5 @@
 {
-  "name": "locale-admin",
+  "name": "events-admin",
   "private": true,
   "type": "module",
   "scripts": {

@@ -1,4 +1,4 @@
-# Metalogrom Locale Admin
+# Metalogrom Events Admin
 
 CLI for managing cities, their sources and upcoming events.
 
@@ -29,7 +29,7 @@ pnpm events 1
 
 Deleting a city also deletes its sources.
 
-Commands run on prod. Add `:dev` (for example `pnpm events:dev 1`) to use your local `locale-api`.
+Commands run on prod. Add `:dev` (for example `pnpm events:dev 1`) to use your local `events-api`.
 
 ## Development
 
@@ -54,7 +54,7 @@ git status
 git add .
 git commit -m "hello world"
 
-git remote add origin https://github.com/maksymiliankarol/locale-admin.git
+git remote add origin https://github.com/maksymiliankarol/events-admin.git
 git branch -M main
 git push -u origin main
 ```
