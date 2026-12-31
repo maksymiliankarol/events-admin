@@ -8,6 +8,7 @@ export const sourceAdd = async (args: string[]) => {
       city: { type: 'string' },
       name: { type: 'string' },
       url: { type: 'string' },
+      category: { type: 'string' }
     },
   })
   const { city, ...source } = values

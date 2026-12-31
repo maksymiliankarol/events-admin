@@ -15,7 +15,7 @@ const commands: Record<string, { usage: string; run: (args: string[]) => Promise
     run: cityDelete,
   },
   'source-add': {
-    usage: '--city <city-id> --name <name> --url <url>',
+    usage: '--city <city-id> --name <name> --url <url> --category <category>',
     run: sourceAdd,
   },
   'source-list': {

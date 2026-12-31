@@ -13,7 +13,7 @@ pnpm city-add --name new-york --label "New York" --country US
 pnpm city-delete 1
 
 # Add and delete a source (--city is the city ID)
-pnpm source-add --city 1 --name "Example" --url https://example.com/events
+pnpm source-add --city 1 --name "Example" --url https://example.com/events --category "mixed"
 
 # List a city's sources (by city ID)
 pnpm source-list 1
